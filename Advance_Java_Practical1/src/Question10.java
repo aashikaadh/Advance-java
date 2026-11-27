@@ -55,7 +55,7 @@ public class Question10  extends JFrame implements ChangeListener{
     }
 		
 	
-
+ 
 	public static void main(String[] args) {
 		new  Question10();
 

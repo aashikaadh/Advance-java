@@ -151,7 +151,7 @@ public class SwingComponentDemo extends JFrame {
 		setVisible(true);// display the jframe on screen
 
 	}
-
+   
 	public static void main(String[] args) {
 		new SwingComponentDemo();
 

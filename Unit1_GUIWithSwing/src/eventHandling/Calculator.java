@@ -119,7 +119,7 @@ public class Calculator extends JFrame implements ActionListener{
             display.setText(display.getText() + command);
         }
 
-        // Handle clear button
+        // Handle clear button 
         else if (command.equals("C")) {
             display.setText("");
             num1 = 0;

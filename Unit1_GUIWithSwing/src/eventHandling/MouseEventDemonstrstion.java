@@ -25,7 +25,7 @@ public class MouseEventDemonstrstion extends JFrame implements MouseListener {
 	}
 
 	public static void main(String[] args) {
-		new MouseEventDemonstrstion();
+		new MouseEventDemonstrstion(); 
 
 	}
 
